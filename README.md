@@ -70,11 +70,6 @@ The main evaluation metric is:
 
 - **Error Rate** → Percentage of loans predicted incorrectly.
 
-Additional metrics used for deeper evaluation:
-- Accuracy  
-- Precision / Recall / F1-score  
-- Confusion matrix  
-- ROC-AUC curve
 
 ---
 
